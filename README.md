@@ -12,7 +12,7 @@
 
 > 💭 **You don't have to have the perfect words. Just a place to start.**
 >
-> *Built with the hope that even a small thought, shared with courage, can remind someone that they are not alone.*
+> *This is Built with the hope that even a small thought, shared with courage, can remind someone that they are not alone.*
 
 </div>
 
